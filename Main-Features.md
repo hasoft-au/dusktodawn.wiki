@@ -1,4 +1,13 @@
+Some concerns to consider.
+
+The lack of internet in places where star gazing and astronomy is popular.
+Similar applications that already exist. 
+Most of the time people can just look at the sky and tell if the night is a good night or not. This may not be the case in a large city.
+
+
+
 Planned to be hybrid app made with Ionic. Will be usable on both Android and IOS.
+
 
 Main Features
 
@@ -13,5 +22,8 @@ Looking at other applications they have events also. This may be a bit of a tric
 # Location
 Using location will also help tie in with weather and viewing. 
 
+# Night Mode
+Most space applications have a night mode and day mode. Night mode consists of turning the screen a red color to avoid the user losing their night vision. This may not be as important but still an important feature if they use the application outdoors at night.
+
 # Extra
-This application will be designed for a more general public. Not so much the pros or intermediaries, although they can still use it, amateurs and new comers will be the main focus for the application. 
+This application will be designed for a more general public. Not so much the pros or intermediaries, although they can still use it, amateurs and new users will be the main focus for the application. 
