@@ -7,7 +7,7 @@ Dan is not interested in looking or learning about the stars. Dan has a new girl
 
 # Scenario Two
 
-
+Sarah has been using Dusk to Dawn for around 2 months. She has avidly been watching the night sky and being engaged in what is happening. She wishes to expand her knowledge on the area and seek to introduce it to others. 
 
 
 # Scenario Three
@@ -15,9 +15,3 @@ Dan is not interested in looking or learning about the stars. Dan has a new girl
 
 
 
-# Scenario Four
-
-
-
-
-# Scenario Five
