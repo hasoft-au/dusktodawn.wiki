@@ -5,6 +5,8 @@ This will make it easier to create the hybrid app. As this is only a beginner ap
 
 ## Technologies
 
+[Ionic](http://ionic.io/)
+
 * [HTML5](http://www.w3schools.com/html/html5_intro.asp)
 * [CSS3](http://www.w3schools.com/css/css3_intro.asp)
 * [JS](http://www.w3schools.com/js/)
